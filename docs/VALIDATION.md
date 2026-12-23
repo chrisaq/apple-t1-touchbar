@@ -41,3 +41,11 @@ The revised package has not been installed on the host.
 Revision 0.1-3 registers the normal HID resume callback. All three modules
 compiled for 7.2.5-3-omarchy; its package built and passed archive/input integrity
 checks. The root manual-repair script and runtime resume remain untested.
+
+Revision 0.1-4 migrates `apple-ibridge` from the removed `struct acpi_driver`
+interface to `struct platform_driver` with `.acpi_match_table`. All three
+modules compiled without warnings against `7.3.10-6-omarchy` headers; the
+package built, passed archive/input integrity checks, installed via
+`scripts/install-package`, and activated on MacBookPro13,2 (`7.3.10-6-omarchy`)
+with both `apple_ibridge` and `apple_ib_tb` reaching `live`. Cold boot and
+suspend/resume on `7.3.10-6-omarchy` remain to be tested.

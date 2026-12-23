@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-2.0-only
 pkgname=apple-t1-touchbar-dkms
 pkgver=0.1
-pkgrel=3
+pkgrel=4
 pkgdesc='Apple T1 Touch Bar keyboard mode with deferred USB configuration and late activation'
 arch=('x86_64')
 license=('GPL-2.0-only')
@@ -47,7 +47,7 @@ package() {
 }
 
 sha256sums=(
-    '8a1cdaaf0c4312857833ef0a859ab8989b3d2724b8a225bd1e8acad3459d7cb9'
+    '72708fab892701a1df009e00104db144b62133de814cf7bf7c96c829879aa05e'
     '0b95701c3ec490b3e158ced93c2a4233551d21ce945d99d436fee3684f850150'
     '2aa2caf1adce868dd5c76b648645bb599bc5c8d66c53e26ae12b0c3281dea5a7'
     '3b0a13160e5091420cff507ccc87f6b1e7127932a5c120ee345365d0870477ef'
